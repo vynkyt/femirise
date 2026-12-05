@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donate — FemiRISE</title>
+<meta name="description" content="Support FemiRISE and help keep feminist programs, workshops, and community spaces accessible to women who need them.">
+<meta name="theme-color" content="#820260">
+<link rel="icon" href="logo-assets/icon-purple.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem("femirise-theme");
+    if (saved) document.documentElement.setAttribute("data-theme", saved);
+  } catch (e) {}
+})();
+</script>
+<script src="script.js" defer></script>
+</head>
+<body data-page="donate">
+<div id="site-header"></div>
+<main id="main">
+  <section class="wrap page-hero">
+    <div class="page-hero-inner reveal">
+      <p class="eyebrow">Donate</p>
+      <h1>Fund the next woman who says “I can do it too.”</h1>
+      <p class="lede">FemiRISE is building spaces that many women have been told not to expect. Your donation helps keep programs accessible, pay for the practical things that make them run, and put resources behind women-led ideas.</p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="split">
+      <div class="donate-panel reveal">
+        <h2>Make a donation pledge</h2>
+        <p>We do not process card payments on this site yet. Choose an amount, send us a pledge by email, and we will reply with secure donation instructions.</p>
+        <div class="amount-row" aria-label="Suggested donation amounts">
+          <button class="amount" type="button" data-amount="25">25</button>
+          <button class="amount" type="button" data-amount="50">50</button>
+          <button class="amount" type="button" data-amount="100">100</button>
+          <button class="amount" type="button" data-amount="250">250</button>
+          <button class="amount" type="button" data-amount="Other">Other</button>
+        </div>
+        <form class="donate-form" id="donate-form">
+          <label>Your name
+            <input name="name" type="text" autocomplete="name" required>
+          </label>
+          <label>Email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>Amount
+            <input id="donate-amount" name="amount" type="text" inputmode="decimal" placeholder="e.g. 50" required>
+          </label>
+          <label>Anything you want us to know? (optional)
+            <textarea name="note" rows="3" placeholder="A note, a dedication, or a question"></textarea>
+          </label>
+          <button class="btn primary" type="submit">Email donation pledge <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></button>
+          <div class="form-status" id="donate-status" role="status"></div>
+          <p class="tiny mb-0">This opens your email app. We will never ask for card details by email. If you are unsure, write to <a href="mailto:femirisen@gmail.com">femirisen@gmail.com</a> first.</p>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="card">
+          <div class="icon-box pink"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div>
+          <h3>Where your support goes</h3>
+          <ul class="press-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span><b>Programs and workshops.</b> Materials, facilitation, and the practical costs of running a good room.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span><b>Access.</b> Helping women participate when cost, travel, or access needs would otherwise keep them out.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span><b>Community care.</b> Volunteer onboarding, safeguarding, and the support that makes a community safe to stay in.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg><span><b>Women-led ideas.</b> Small grants or resources for projects that need a first push, not a perfect pitch.</span></li>
+          </ul>
+        </div>
+        <div class="callout mt">
+          <p><strong>Transparency matters.</strong> We are a young organisation building proper financial processes. If you need details before donating, email us and we will answer honestly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section band">
+    <div class="section-head reveal">
+      <p class="eyebrow">Other ways to give</p>
+      <h2>Not everyone can give money. That is okay.</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card reveal">
+        <div class="icon-box teal"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></div>
+        <h3>Give time</h3>
+        <p>Volunteer for an event, facilitate a circle, or help behind the scenes. Time is a real contribution.</p>
+        <a class="link-arrow" href="volunteer.html">Volunteer <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box orange"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></div>
+        <h3>Share the work</h3>
+        <p>Send FemiRISE to a woman who needs it, share a workshop, or bring our programs to a community you know.</p>
+        <a class="link-arrow" href="programs.html">Explore programs <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box mauve"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div>
+        <h3>Partner with us</h3>
+        <p>Schools, community groups, and organisations can host workshops, co-create programs, or support a chapter.</p>
+        <a class="link-arrow" href="mailto:femirisen@gmail.com?subject=Partnership">Start a conversation <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section band">
+    <div class="split">
+      <div class="reveal">
+        <p class="eyebrow">Institutional giving</p>
+        <h2>For donors, funds, and partners.</h2>
+        <p>If you are giving on behalf of an organisation, fund, school, or family, we can provide a simple proposal, a clear description of the work, and a named contact for the relationship.</p>
+        <p>We are especially interested in support that helps us build safeguarding, accessibility, and volunteer infrastructure properly — not just run one-off events.</p>
+      </div>
+      <div class="card reveal">
+        <h3>Talk to us first</h3>
+        <p>Email <a href="mailto:femirisen@gmail.com?subject=Institutional%20giving">femirisen@gmail.com</a> with “Institutional giving” in the subject. Tell us what you are hoping to support and any timelines or requirements.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:femirisen@gmail.com?subject=Institutional%20giving">Email the team <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>Small support. Real room to grow.</h2>
+        <p>Every pledge helps us keep the door open for a woman who has been waiting for a place like this.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#donate-form">Make a pledge</a>
+        <a class="btn ghost" href="volunteer.html">Volunteer instead</a>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

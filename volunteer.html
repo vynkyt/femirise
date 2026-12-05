@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer — FemiRISE</title>
+<meta name="description" content="Volunteer with FemiRISE, get a volunteer ID, and track the contributions you make across events, workshops, and community work.">
+<meta name="theme-color" content="#820260">
+<link rel="icon" href="logo-assets/icon-purple.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem("femirise-theme");
+    if (saved) document.documentElement.setAttribute("data-theme", saved);
+  } catch (e) {}
+})();
+</script>
+<script src="script.js" defer></script>
+</head>
+<body data-page="volunteer">
+<div id="site-header"></div>
+<main id="main">
+  <section class="wrap page-hero">
+    <div class="page-hero-inner reveal">
+      <p class="eyebrow">Volunteer</p>
+      <h1>Give time. Gain a community.</h1>
+      <p class="lede">FemiRISE runs because women and allies show up for it. Volunteers facilitate circles, support workshops, research, design, write, organise, and hold the community together. You do not need a perfect CV — just care and a little time.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://forms.gle/o4HiS9R29F6Bs83t7" target="_blank" rel="noopener">Sign up to volunteer <svg class="ic" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <a class="btn" href="#lookup">Check my contributions</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="split">
+      <div class="reveal">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>From sign-up to your volunteer ID.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div>
+              <h3>Tell us how you want to help</h3>
+              <p>Fill in the sign-up form and choose the volunteer path. Tell us what you are good at, what you want to learn, and how much time you can give.</p>
+              <a class="btn small" href="https://forms.gle/o4HiS9R29F6Bs83t7" target="_blank" rel="noopener">Open the sign-up form <svg class="ic" aria-hidden="true"><use href="#i-external"/></svg></a>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <div>
+              <h3>Get matched and get your ID</h3>
+              <p>If there is a fit, we will connect you with a team or event. Once you are onboarded, you receive a volunteer ID by email. Keep it somewhere safe.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <div>
+              <h3>Contribute and check your record</h3>
+              <p>After each event or program, the team logs your contribution. Enter your volunteer ID below to see your hours, contributions, and last activity.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="reveal" id="lookup">
+        <div class="volunteer-lookup">
+          <h3>Volunteer contributions</h3>
+          <p>Enter the volunteer ID from your welcome email to see your record.</p>
+          <div class="lookup-row">
+            <label class="small" for="volunteerIdInput" style="position:absolute;left:-9999px">Volunteer ID</label>
+            <input id="volunteerIdInput" type="text" placeholder="e.g. FR-0000" autocomplete="off" spellcheck="false">
+            <button class="btn primary" id="lookupBtn" type="button">View hours</button>
+          </div>
+          <div class="lookup-result" id="lookup-result" aria-live="polite">
+            <p class="small">Your record is only shown when you enter a valid ID. We do not publish volunteer data.</p>
+          </div>
+        </div>
+        <div class="callout safe mt">
+          <p><strong>Privacy note:</strong> the tracker shows the contributions linked to your volunteer ID. If you think something is missing or wrong, email <a href="mailto:femirisen@gmail.com">femirisen@gmail.com</a> and we will check it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section band">
+    <div class="section-head reveal">
+      <p class="eyebrow">Ways to help</p>
+      <h2>There is no single volunteer shape.</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card reveal">
+        <div class="icon-box pink"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></div>
+        <h3>Event support</h3>
+        <p>Help run workshops and community events: welcome people, manage the room, support accessibility, and make sure nobody is left standing alone.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box teal"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></div>
+        <h3>Facilitation</h3>
+        <p>Hold a learning circle or co-facilitate a workshop. We provide a framework, training, and a co-facilitator where possible.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box orange"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></div>
+        <h3>Research &amp; writing</h3>
+        <p>Write explainers, help build the library, research opportunities, or turn complicated ideas into clear, useful resources.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box mauve"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></div>
+        <h3>Design &amp; tech</h3>
+        <p>Make things look and work better: graphics, slides, the website, forms, and the small systems that keep a nonprofit running.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box pink"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></div>
+        <h3>Community care</h3>
+        <p>Check in on people, help onboard new volunteers, and make the community feel like somewhere people can stay.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-box teal"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></div>
+        <h3>Chapter building</h3>
+        <p>Bring FemiRISE to your campus or region. Start small, build a team, and run local circles and workshops with our support.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section band">
+    <div class="split">
+      <div class="reveal">
+        <p class="eyebrow">What we ask</p>
+        <h2>Care, boundaries, and follow-through.</h2>
+        <p>Volunteering with FemiRISE means agreeing to our Code of Conduct and Safeguarding Policy, respecting confidentiality, and communicating when something changes.</p>
+        <p>We do not expect unlimited availability. We do expect honesty about what you can give, and care for the people in the room.</p>
+        <div class="actions">
+          <a class="btn" href="code-of-conduct.html">Read the Code of Conduct</a>
+          <a class="btn" href="safeguarding.html">Safeguarding Policy</a>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>Before you start</h3>
+        <ul class="press-list">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Read the Code of Conduct and Safeguarding Policy.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span>Tell us your availability and access needs.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Keep community stories and personal data confidential.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><span>Report concerns early. You will not be punished for raising something in good faith.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>Your time can change a room.</h2>
+        <p>Sign up, tell us what you can offer, and we will find a place for it.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://forms.gle/o4HiS9R29F6Bs83t7" target="_blank" rel="noopener">Sign up to volunteer</a>
+        <a class="btn ghost" href="mailto:femirisen@gmail.com?subject=Volunteer%20question">Ask a question</a>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

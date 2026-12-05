@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incident Report — FemiRISE</title>
+<meta name="description" content="File a confidential incident report with FemiRISE. For harassment, safeguarding concerns, boundary violations, or harm in a FemiRISE space.">
+<meta name="theme-color" content="#820260">
+<link rel="icon" href="logo-assets/icon-purple.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem("femirise-theme");
+    if (saved) document.documentElement.setAttribute("data-theme", saved);
+  } catch (e) {}
+})();
+</script>
+<script src="script.js" defer></script>
+</head>
+<body data-page="incident-report">
+<div id="site-header"></div>
+<main id="main">
+  <section class="wrap page-hero">
+    <div class="page-hero-inner reveal">
+      <p class="eyebrow">Safety · Incident Report</p>
+      <h1>Tell us what happened.</h1>
+      <p class="lede">Use this page to report harassment, a safeguarding concern, a boundary violation, retaliation, or anything that made a FemiRISE space feel unsafe. You can report anonymously, though we may not be able to follow up without contact details.</p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="callout warn reveal">
+      <p><strong>If someone is in immediate danger, contact your local emergency services first.</strong> FemiRISE is not an emergency service. This form opens your email app; it is not a live server and does not provide an instant response.</p>
+    </div>
+
+    <div class="split">
+      <div class="panel reveal">
+        <h2>Confidential report</h2>
+        <p class="small">Only include what you are comfortable sharing. You can leave optional fields blank. If you are under 18, you can ask a trusted adult to help you submit this.</p>
+        <form class="form" id="incident-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="incident-name">Your name <span class="hint">(optional)</span></label>
+              <input id="incident-name" name="name" type="text" autocomplete="name" placeholder="You can stay anonymous">
+            </div>
+            <div class="field">
+              <label for="incident-email">Email <span class="hint">(optional)</span></label>
+              <input id="incident-email" name="email" type="email" autocomplete="email" placeholder="So we can follow up">
+            </div>
+            <div class="field">
+              <label for="incident-role">I am a…</label>
+              <select id="incident-role" name="role">
+                <option value="">Prefer not to say</option>
+                <option>Young person / student</option>
+                <option>Community member</option>
+                <option>Volunteer</option>
+                <option>Facilitator</option>
+                <option>Parent or guardian</option>
+                <option>Partner or external contact</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="incident-type">Type of concern</label>
+              <select id="incident-type" name="type">
+                <option value="">Select if you can</option>
+                <option>Harassment or discrimination</option>
+                <option>Safeguarding concern</option>
+                <option>Boundary violation</option>
+                <option>Retaliation</option>
+                <option>Online harm</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="incident-when">When did it happen?</label>
+              <input id="incident-when" name="when" type="text" placeholder="Date, time, or approximate">
+            </div>
+            <div class="field">
+              <label for="incident-where">Where did it happen?</label>
+              <input id="incident-where" name="where" type="text" placeholder="Event, program, online space, etc.">
+            </div>
+            <div class="field full">
+              <label for="incident-people">People involved <span class="hint">(optional)</span></label>
+              <input id="incident-people" name="people" type="text" placeholder="Names or roles, if you know them">
+            </div>
+            <div class="field full">
+              <label for="incident-description">What happened?</label>
+              <textarea id="incident-description" name="description" required placeholder="Describe what happened in your own words. Include what you saw, heard, or experienced."></textarea>
+              <span class="hint">You do not need to have every detail. Write what you know.</span>
+            </div>
+            <div class="field full">
+              <label for="incident-needs">What do you need right now? <span class="hint">(optional)</span></label>
+              <textarea id="incident-needs" name="needs" rows="3" placeholder="For example: someone to talk to, a safety plan, or no contact with a specific person"></textarea>
+            </div>
+            <div class="field full">
+              <label class="check-row" for="incident-contact">
+                <input id="incident-contact" name="contact" type="checkbox" value="Yes, it is okay to contact me">
+                <span>It is okay to contact me about this report. I understand that if I leave no contact details, FemiRISE may not be able to follow up.</span>
+              </label>
+            </div>
+          </div>
+          <button class="btn primary" type="submit">Send report by email <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></button>
+          <div class="form-status" id="incident-status" role="status"></div>
+          <p class="tiny mb-0">This opens your email app with the report. If it does not open, email <a href="mailto:femirisen@gmail.com?subject=Incident%20Report">femirisen@gmail.com</a> with “Incident Report” in the subject.</p>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="card">
+          <h3>What happens after you report</h3>
+          <ol class="report-steps">
+            <li>A small safety group receives your email.</li>
+            <li>We check whether anyone is in immediate danger.</li>
+            <li>We listen, record what you shared, and explain the options.</li>
+            <li>We agree next steps with you where possible.</li>
+            <li>We follow up and review what we can learn.</li>
+          </ol>
+        </div>
+        <div class="callout safe mt">
+          <p><strong>You will not be punished for reporting in good faith.</strong> Retaliation against someone who raises a concern is itself a breach of our Code of Conduct.</p>
+        </div>
+        <div class="card mt">
+          <h3>Other ways to reach us</h3>
+          <p>Email <a href="mailto:femirisen@gmail.com?subject=Safety%20concern">femirisen@gmail.com</a> with “Safety” in the subject. If you are a young person, you can ask a trusted adult to contact us with you.</p>
+          <p class="small mb-0">If you are not sure whether something is reportable, you can ask us without giving details first.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>Read the policies behind this process.</h2>
+        <p>Our Code of Conduct, Safeguarding Policy, and Privacy and Terms explain how we handle reports.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="code-of-conduct.html">Code of Conduct</a>
+        <a class="btn ghost" href="safeguarding.html">Safeguarding Policy</a>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
