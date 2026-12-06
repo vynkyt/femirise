@@ -733,7 +733,7 @@ html[data-theme="night"] .btn.primary:hover { background: var(--mauve); border-c
   border-radius: 50%;
   cursor: pointer;
 }
-.filter-pill.active .filter-reset { display: grid; }
+.filter-reset:not([hidden]) { display: grid; }
 .filter-reset .ic { width: 12px; height: 12px; }
 .filter-menu {
   position: absolute;
@@ -1536,8 +1536,9 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .directory-search { min-height: 56px; padding: 0 16px; }
   .directory-search input { font-size: 18px; }
   .directory-filters { gap: 8px; margin-top: 12px; }
-  .filter-pill { min-height: 40px; padding: 0 34px 0 13px; font-size: 15px; }
-  .filter-pill select { max-width: 190px; font-size: 15px; }
+  .filter-pill { min-height: 40px; }
+  .filter-trigger { min-height: 40px; padding: 0 34px 0 13px; font-size: 15px; }
+  .filter-pill.active:not(.sort) .filter-trigger { padding-left: 6px; }
   .directory-card { min-height: 0; padding: 22px 18px; }
   .directory-card h2 { font-size: clamp(28px, 9vw, 38px); }
   .directory-card p { font-size: 17px; }
@@ -1550,7 +1551,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
 
 @media (max-width: 520px) {
   .filter-pill { flex: 1 1 100%; }
-  .filter-pill select { flex: 1; max-width: none; }
+  .filter-trigger { flex: 1; }
+  .filter-menu { left: 0; right: 0; width: auto; max-width: none; min-width: 0; }
 }
 
 @media (max-width: 420px) {

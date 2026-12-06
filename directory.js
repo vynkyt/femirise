@@ -76,7 +76,9 @@
         const matchesSearch = !query || haystack.includes(query);
         const matchesFilters = filterPills.every((pill) => {
           const values = valuesOf(pill);
-          return values.length === 0 || values.includes(card.dataset[pill.dataset.filterKey]);
+          if (!values.length) return true;
+          const cardValues = String(card.dataset[pill.dataset.filterKey] || "").split(/\s+/);
+          return values.some((value) => cardValues.includes(value));
         });
         card.hidden = !(matchesSearch && matchesFilters);
       });

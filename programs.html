@@ -162,42 +162,54 @@
   </label>
 
   <div class="directory-filters" aria-label="Program filters">
-    <label class="filter-pill sort">
-      <span class="filter-key">Sort by</span>
-      <select data-directory-sort data-default="soonest">
-        <option value="soonest">Soonest first</option>
-        <option value="latest">Latest first</option>
-        <option value="az">A–Z</option>
-      </select>
-      <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-    </label>
-    <label class="filter-pill">
-      <span class="filter-key">Status</span>
-      <select data-directory-filter="status">
-        <option value="all">All statuses</option>
-        <option value="open">Open now</option>
-        <option value="coming">Coming soon</option>
-      </select>
-      <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-    </label>
-    <label class="filter-pill">
-      <span class="filter-key">Format</span>
-      <select data-directory-filter="format">
-        <option value="all">All formats</option>
-        <option value="online">Online</option>
-        <option value="in-person">In person</option>
-      </select>
-      <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-    </label>
-    <label class="filter-pill">
-      <span class="filter-key">Topic</span>
-      <select data-directory-filter="topic">
-        <option value="all">All topics</option>
-        <option value="reading">Reading</option>
-        <option value="projects">Projects</option>
-      </select>
-      <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
-    </label>
+    <div class="filter-pill sort" data-filter data-filter-key="sort" data-filter-default="soonest">
+      <button class="filter-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        <span class="filter-key">Sort by</span>
+        <span class="filter-value">Soonest first</span>
+        <svg class="ic filter-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </button>
+      <div class="filter-menu" hidden>
+        <label class="filter-option"><input type="radio" name="program-sort" value="soonest" data-label="Soonest first" checked><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Soonest first</span></label>
+        <label class="filter-option"><input type="radio" name="program-sort" value="latest" data-label="Latest first"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Latest first</span></label>
+        <label class="filter-option"><input type="radio" name="program-sort" value="az" data-label="A–Z"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>A–Z</span></label>
+      </div>
+    </div>
+    <div class="filter-pill" data-filter data-filter-key="status" data-filter-multiple data-filter-empty="All statuses">
+      <button class="filter-reset" type="button" aria-label="Clear status filter" hidden><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="filter-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        <span class="filter-key">Status</span>
+        <span class="filter-value">All statuses</span>
+        <svg class="ic filter-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </button>
+      <div class="filter-menu" hidden>
+        <label class="filter-option"><input type="checkbox" value="open" data-label="Open now"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Open now</span></label>
+        <label class="filter-option"><input type="checkbox" value="coming" data-label="Coming soon"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Coming soon</span></label>
+      </div>
+    </div>
+    <div class="filter-pill" data-filter data-filter-key="format" data-filter-multiple data-filter-empty="All formats">
+      <button class="filter-reset" type="button" aria-label="Clear format filter" hidden><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="filter-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        <span class="filter-key">Format</span>
+        <span class="filter-value">All formats</span>
+        <svg class="ic filter-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </button>
+      <div class="filter-menu" hidden>
+        <label class="filter-option"><input type="checkbox" value="online" data-label="Online"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Online</span></label>
+        <label class="filter-option"><input type="checkbox" value="in-person" data-label="In person"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>In person</span></label>
+      </div>
+    </div>
+    <div class="filter-pill" data-filter data-filter-key="topic" data-filter-multiple data-filter-empty="All topics">
+      <button class="filter-reset" type="button" aria-label="Clear topic filter" hidden><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="filter-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        <span class="filter-key">Topic</span>
+        <span class="filter-value">All topics</span>
+        <svg class="ic filter-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </button>
+      <div class="filter-menu" hidden>
+        <label class="filter-option"><input type="checkbox" value="reading" data-label="Reading"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Reading</span></label>
+        <label class="filter-option"><input type="checkbox" value="projects" data-label="Projects"><span class="filter-box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><span>Projects</span></label>
+      </div>
+    </div>
     <button class="filter-clear" data-directory-clear type="button" hidden><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg> Clear filters</button>
   </div>
 
