@@ -21,7 +21,10 @@
     const inputsIn = (pill) => Array.from(pill.querySelectorAll("input"));
     const selectedInputs = (pill) => inputsIn(pill).filter((input) => input.checked);
     const valuesOf = (pill) => selectedInputs(pill).map((input) => input.value);
-    const valueOf = (pill) => (isMultiple(pill) ? valuesOf(pill) : selectedInputs(pill)[0]?.value || "");
+    const valueOf = (pill) => {
+      if (!pill) return "";
+      return isMultiple(pill) ? valuesOf(pill) : selectedInputs(pill)[0]?.value || "";
+    };
     const labelOf = (input) => input.dataset.label || input.closest(".filter-option")?.textContent.trim() || input.value;
 
     const syncPill = (pill) => {
