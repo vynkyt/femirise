@@ -20,13 +20,14 @@
 })();
 </script>
 <script src="script.js" defer></script>
+<script src="directory.js" defer></script>
 </head>
 <body data-page="workshops">
 <div id="site-header"></div>
 <main id="main">
   <section class="wrap page-hero">
     <div class="page-hero-inner reveal">
-      <!-- <p class="eyebrow">Workshops</p> -->
+      <p class="eyebrow">Workshops</p>
       <h1>FemiRISE Workshops</h1>
       <p class="lede">FemiRISE workshops are practical, warm, and built for women who learn best through facilitated learning and discussion! We would love to see you attend!</p>
       <div class="actions">
@@ -36,41 +37,109 @@
     </div>
   </section>
 
-  <section class="wrap section">
-    <div class="section-head reveal">
-      <!-- <p class="eyebrow">The workshop shelf</p> -->
-      <h2>Upcoming Workshops</h2>
-      <!-- <p class="section-sub">Formats and schedules vary by chapter and season. Tell us what you want and we will let you know what is coming up.</p> -->
+  <section class="wrap directory" data-directory data-directory-noun="workshop">
+    <label class="directory-search">
+      <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+      <input type="search" data-directory-search placeholder="Search for your next workshop..." aria-label="Search workshops" autocomplete="off">
+    </label>
+
+    <div class="directory-filters" aria-label="Workshop filters">
+      <label class="filter-pill sort">
+        <span class="filter-key">Sort by</span>
+        <select data-directory-sort data-default="soonest">
+          <option value="soonest">Soonest first</option>
+          <option value="latest">Latest first</option>
+          <option value="az">A–Z</option>
+        </select>
+        <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </label>
+      <label class="filter-pill">
+        <span class="filter-key">Status</span>
+        <select data-directory-filter="status">
+          <option value="all">All statuses</option>
+          <option value="open">Open now</option>
+          <option value="coming">Coming soon</option>
+        </select>
+        <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </label>
+      <label class="filter-pill">
+        <span class="filter-key">Format</span>
+        <select data-directory-filter="format">
+          <option value="all">All formats</option>
+          <option value="online">Online</option>
+          <option value="in-person">In person</option>
+        </select>
+        <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </label>
+      <label class="filter-pill">
+        <span class="filter-key">Topic</span>
+        <select data-directory-filter="topic">
+          <option value="all">All topics</option>
+          <option value="history">History</option>
+          <option value="making">STEM</option>
+        </select>
+        <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+      </label>
+      <button class="filter-clear" data-directory-clear type="button" hidden><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg> Clear filters</button>
     </div>
 
-    <article class="workshop reveal">
-      <div>
-        <h3>HERStory</h3>
-        <p>This online workshop discusses how local feminist movements evolved alongside the process of Malaya gaining independence.</p>
-      </div>
-      <div class="workshop-meta">
-        <span class="pill pink">Open to all</span>
-        <span class="pill">Online</span>
-        <span class="pill">60 min</span>
-        <span class="pill pink">Freebies!!</span>
-      </div>
-      <a class="btn small" href="https://forms.gle/m5uvZD3fjwUcWh726">Join now!</a>
-    </article>
+    <p class="directory-count" data-directory-count role="status" aria-live="polite">Loading workshops...</p>
 
-    <article class="workshop reveal">
-      <div>
-        <h3>Fairygotchi Workshop</h3>
-        <p>Learn to make your own tamagotchi, and potentially win the parts to build it!</p>
-      </div>
-      <div class="workshop-meta">
-        <span class="pill pink">Open to all</span>
-        <span class="pill">Online</span>
-        <span class="pill">90 min</span>
-        <span class="pill pink">Freebies!! (Girls Only)</span>
-      </div>
-      <p class="btn small">RSVP link coming soon!</p>
-    </article>
-<!-- 
+    <div class="directory-grid" data-directory-grid aria-label="Workshop results">
+      <article class="directory-card theme-rose" data-title="HERStory" data-tags="history feminist movements malaya independence" data-status="open" data-format="online" data-topic="history" data-order="1">
+        <div class="directory-art" aria-hidden="true">
+          <img src="workshops/herstory.png">
+        </div>
+        <div class="directory-content">
+          <p class="directory-kicker">DEC 8, 7-8 PM (UTC+8)</p>
+          <h2>HERStory</h2>
+          <p>This online workshop discusses how local feminist movements evolved alongside the process of Malaya gaining independence.</p>
+          <div class="directory-details">
+            <p class="directory-detail">Online only · 60 min</p>
+            <p class="directory-detail">Topic: History</p>
+          </div>
+          <a class="btn directory-btn" href="https://forms.gle/m5uvZD3fjwUcWh726" target="_blank" rel="noopener">Join now <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="directory-foot">
+          <div class="directory-foot-links">
+            <a class="directory-discussion" href="#" data-discord-channel="herstory" hidden>Join the discussion in <span>#herstory</span></a>
+          </div>
+        </div>
+        <span class="directory-deadline">Open now</span>
+      </article>
+
+      <article class="directory-card theme-teal" data-title="Fairygotchi Workshop" data-tags="making tamagotchi craft girls freebies" data-status="coming" data-format="online" data-topic="making" data-order="2">
+        <div class="directory-art" aria-hidden="true">
+          <svg class="ic art-main"><use href="#i-spark"/></svg>
+          <svg class="ic art-small art-a"><use href="#i-heart"/></svg>
+          <svg class="ic art-small art-b"><use href="#i-users"/></svg>
+        </div>
+        <div class="directory-content">
+          <p class="directory-kicker">TBC</p>
+          <h2>Fairygotchi Workshop</h2>
+          <p>Learn to make your own tamagotchi, and potentially win the parts to build it!</p>
+          <div class="directory-details">
+            <p class="directory-detail">Online only · 90 min</p>
+            <p class="directory-detail">Topic: STEM, Hardware</p>
+          </div>
+          <span class="btn directory-btn is-disabled" aria-disabled="true">RSVP link coming soon</span>
+        </div>
+        <div class="directory-foot">
+          <div class="directory-foot-links">
+            <a class="directory-discussion" href="#" data-discord-channel="fairygotchi" hidden>Join the discussion in <span>#fairygotchi</span></a>
+          </div>
+        </div>
+        <span class="directory-deadline">Coming soon</span>
+      </article>
+    </div>
+
+    <div class="directory-empty" data-directory-empty hidden>
+      <p>No workshops match that yet. Try another word or filter.</p>
+      <button class="btn" data-directory-clear type="button">Clear filters</button>
+    </div>
+    <noscript><p class="noscript-note">Search and filters need JavaScript. You can still browse the workshop cards above.</p></noscript>
+  </section>
+<!--
   <section class="wrap section band">
     <div class="split">
       <div class="reveal">
