@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog — FemiRISE</title>
+<title>FemiRISE Publications</title>
 <meta name="description" content="Notes from FemiRISE on feminism, community, learning, and building a world where women can do it too.">
 <meta name="theme-color" content="#820260">
 <link rel="icon" href="logo-assets/icon-purple.png" type="image/png">
@@ -19,62 +19,56 @@
   } catch (e) {}
 })();
 </script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js" defer></script>
 <script src="script.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js" defer></script>
 <script src="blog.js" defer></script>
 </head>
-<body data-page="blog">
-<div id="site-header"></div>
+<body data-page="blog" id="top">
+<a class="skip-link" href="#main">skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="FemiRISE home">
+      <img class="logo logo-light" src="logo-assets/logo-purple.png" alt="FemiRISE - An Oasis for Women" width="162" height="46">
+      <img class="logo logo-dark" src="logo-assets/logo-white.png" alt="FemiRISE - An Oasis for Women" width="162" height="46">
+    </a>
+    <div class="blog-actions">
+      <a class="btn" href="index.html"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg> back home</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+        <svg class="ic icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ic icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 <main id="main">
-  <section class="wrap page-hero" id="blog-list-view">
-    <div class="page-hero-inner reveal">
-      <p class="eyebrow">The FemiRISE blog</p>
-      <h1>Notes from the rise.</h1>
-      <p class="lede">Essays, explainers, and small reflections on feminism, community, and the work of becoming. Written by the FemiRISE team and the women in our community.</p>
+  <section class="wrap blog-head" id="blogListView">
+    <div class="reveal">
+      <!-- <p class="eyebrow">notes &amp; ideas</p> -->
+      <h1>FemiRISE Publications</h1>
+      <p class="section-sub">search by word or tag.</p>
     </div>
-  </section>
-
-  <section class="wrap section" id="blog-list-section">
-    <div class="blog-controls reveal">
-      <label class="small" for="blog-search" style="position:absolute;left:-9999px">Search posts</label>
-      <input class="blog-search" id="blog-search" type="search" placeholder="Search notes…" autocomplete="off">
-      <div class="blog-tags" id="blog-tags"></div>
+    <div class="blog-tools reveal">
+      <label class="blog-search" for="blogSearch">
+        <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="blogSearch" type="search" placeholder="search posts..." autocomplete="off" aria-label="Search posts">
+      </label>
+      <div class="filters" id="blogTags" aria-label="Filter posts by tag"></div>
     </div>
-    <div class="post-grid" id="post-grid" aria-live="polite"></div>
-    <div class="blog-empty" id="blog-empty" hidden>No notes match that search yet. Try a different word or tag.</div>
+    <p class="filter-status" id="blogCount" role="status" aria-live="polite">loading posts...</p>
+    <div class="blog-grid" id="blogList"></div>
+    <div class="blog-empty" id="blogEmpty" hidden>no posts match that. try another word or tag?</div>
     <noscript>
-      <div class="blog-empty">The blog needs JavaScript to load posts. You can still read the rest of the site.</div>
+      <div class="blog-empty">the blog needs JavaScript to load posts. you can still read the rest of the site.</div>
     </noscript>
   </section>
-
-  <section class="wrap" id="blog-post-view" hidden>
-    <div class="post-hero">
-      <a class="back-link" href="blog.html"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg> All notes</a>
-      <p class="eyebrow" id="post-tags"></p>
-      <h1 id="post-title">Loading…</h1>
-      <div class="post-meta" id="post-meta"></div>
-    </div>
-    <article class="post-body" id="post-body">
-      <p class="loading">Loading the note…</p>
-    </article>
-    <div class="mt">
-      <a class="btn" href="blog.html"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg> Back to all notes</a>
-    </div>
-  </section>
-
-  <section class="wrap">
-    <div class="cta reveal">
-      <div>
-        <h2>Have something to say?</h2>
-        <p>We publish writing from women in the FemiRISE community. Pitch a note, an explainer, or a reflection.</p>
-      </div>
-      <div class="actions">
-        <a class="btn" href="mailto:femirisen@gmail.com?subject=Blog%20pitch">Pitch a post</a>
-        <a class="btn ghost" href="https://forms.gle/o4HiS9R29F6Bs83t7" target="_blank" rel="noopener">Join FemiRISE</a>
-      </div>
-    </div>
+  <section class="wrap" id="blogPostView" hidden>
+    <div id="blogPost"></div>
   </section>
 </main>
-<div id="site-footer"></div>
+<footer class="blog-footer">
+  <p>made with care by FemiRISE.</p>
+  <p><a href="index.html">back home</a> · <a href="#top">back to top</a> · <a href="mailto:femirisen@gmail.com">say hello</a></p>
+  <p class="small">© <span data-year>2026</span> FemiRISE. An Oasis for Women.</p>
+</footer>
 </body>
 </html>

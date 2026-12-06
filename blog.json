@@ -1,32 +1,28 @@
-[
-  {
-    "slug": "equity-is-not-a-shortcut",
-    "title": "Equity is not a shortcut",
-    "date": "2026-11-18",
-    "author": "FemiRISE team",
-    "tags": ["Feminism", "Guides"],
-    "read": "6 min read",
-    "excerpt": "Why giving women different support is not unfair — and what equality misses when it ignores the starting line.",
-    "file": "equity-is-not-a-shortcut.md"
-  },
-  {
-    "slug": "start-a-reading-circle",
-    "title": "How to start a feminist reading circle",
-    "date": "2026-10-02",
-    "author": "FemiRISE team",
-    "tags": ["Community", "Guides"],
-    "read": "5 min read",
-    "excerpt": "A low-pressure guide to gathering women around a book, a question, and a pot of tea.",
-    "file": "start-a-reading-circle.md"
-  },
-  {
-    "slug": "women-can-do-it-too",
-    "title": "What we mean when we say ‘women can do it too’",
-    "date": "2026-08-21",
-    "author": "FemiRISE team",
-    "tags": ["Feminism", "Community"],
-    "read": "4 min read",
-    "excerpt": "It is not a slogan. It is a promise about skills, access, and the courage to begin.",
-    "file": "women-can-do-it-too.md"
-  }
-]
+{
+  "posts": [
+    {
+      "slug": "equity-is-not-a-shortcut",
+      "title": "Equity is not a shortcut",
+      "date": "2026-11-18",
+      "tags": ["feminism", "guides"],
+      "excerpt": "Why giving women different support is not unfair — and what equality misses when it ignores the starting line.",
+      "file": "equity-is-not-a-shortcut.md"
+    },
+    {
+      "slug": "start-a-reading-circle",
+      "title": "How to start a feminist reading circle",
+      "date": "2026-10-02",
+      "tags": ["community", "guides"],
+      "excerpt": "A low-pressure guide to gathering women around a book, a question, and a pot of tea.",
+      "file": "start-a-reading-circle.md"
+    },
+    {
+      "slug": "women-can-do-it-too",
+      "title": "What we mean when we say ‘women can do it too’",
+      "date": "2026-08-21",
+      "tags": ["feminism", "community"],
+      "excerpt": "It is not a slogan. It is a promise about skills, access, and the courage to begin.",
+      "file": "women-can-do-it-too.md"
+    }
+  ]
+}
