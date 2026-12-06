@@ -681,13 +681,12 @@ html[data-theme="night"] .btn.primary:hover { background: var(--mauve); border-c
 }
 .directory-search input::placeholder { color: var(--ink-soft); opacity: 0.8; }
 
-.directory-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 16px 0 10px; }
+.directory-filters { position: relative; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 16px 0 10px; }
 .filter-pill {
   position: relative;
   display: inline-flex;
   align-items: center;
   min-height: 42px;
-  padding: 0 37px 0 15px;
   font-family: inherit;
   font-size: 16px;
   color: var(--ink);
@@ -695,28 +694,89 @@ html[data-theme="night"] .btn.primary:hover { background: var(--mauve); border-c
   border: 1px solid var(--line);
   border-radius: 999px;
   box-shadow: 1px 1px 0 var(--shadow);
-  cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease, color 0.15s ease;
 }
 .filter-pill:hover { background: var(--blush-soft); }
-.filter-pill.active, .filter-pill.sort { background: var(--hero); border-color: var(--hero); color: var(--on-hero); }
-.filter-key { opacity: 0.72; white-space: nowrap; }
-.filter-key::after { content: "|"; margin: 0 6px; opacity: 0.5; }
-.filter-pill select {
-  max-width: 220px;
-  padding: 0;
+.filter-pill.active { background: var(--pink-soft); border-color: var(--pink); color: var(--hero); }
+.filter-pill.sort { background: var(--hero); border-color: var(--hero); color: var(--on-hero); }
+.filter-pill.sort:hover { background: var(--hero-deep); border-color: var(--hero-deep); }
+.filter-trigger {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 0 38px 0 15px;
   font-family: inherit;
   font-size: 16px;
   color: inherit;
-  background: transparent;
+  text-align: left;
+  background: none;
   border: 0;
-  outline: none;
-  appearance: none;
-  -webkit-appearance: none;
   cursor: pointer;
 }
-.filter-pill select option { color: var(--ink); background: var(--paper-hi); }
-.filter-pill .ic { position: absolute; right: 14px; width: 14px; height: 14px; pointer-events: none; }
+.filter-pill.active:not(.sort) .filter-trigger { padding-left: 6px; }
+.filter-key { opacity: 0.72; white-space: nowrap; }
+.filter-key::after { content: "|"; margin: 0 6px; opacity: 0.5; }
+.filter-value { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.filter-trigger .filter-chevron { position: absolute; right: 14px; width: 14px; height: 14px; pointer-events: none; transition: transform 0.15s ease; }
+.filter-pill.open .filter-chevron { transform: rotate(180deg); }
+.filter-reset {
+  display: none;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-left: 10px;
+  padding: 0;
+  flex: none;
+  color: #fff;
+  background: #ff5b9a;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.filter-pill.active .filter-reset { display: grid; }
+.filter-reset .ic { width: 12px; height: 12px; }
+.filter-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 50;
+  min-width: 220px;
+  max-width: min(320px, calc(100vw - 40px));
+  padding: 10px;
+  background: var(--card);
+  border: 2px solid var(--pink);
+  border-radius: 16px;
+  box-shadow: 3px 6px 0 var(--shadow-strong);
+}
+.filter-menu[hidden] { display: none; }
+.filter-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  font-size: 17px;
+  color: var(--ink);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.filter-option:hover { background: var(--blush-soft); }
+.filter-option input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.filter-box {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #fff;
+  background: var(--paper-hi);
+  border: 2px solid var(--blush);
+  border-radius: 7px;
+}
+.filter-box .ic { width: 14px; height: 14px; opacity: 0; }
+.filter-option input:checked + .filter-box { background: #ff5b9a; border-color: #ff5b9a; }
+.filter-option input:checked + .filter-box .ic { opacity: 1; }
+.filter-option input:focus-visible + .filter-box { outline: 2px dashed var(--pink); outline-offset: 2px; }
 .filter-clear {
   display: inline-flex;
   align-items: center;
